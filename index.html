@@ -6,7 +6,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>XsellBiz | Managed KPI Reporting for Manufacturing</title>
-<meta content="XsellBiz provides managed KPI reporting for manufacturing and operations teams: canonical data mapping, automated calculations, technical checks and recurring Excel reporting." name="description"/>
+<meta content="XsellBiz provides managed KPI reporting for Swiss manufacturing and operations teams using client-supplied CSV files, canonical mapping, technical checks and recurring Excel reports." name="description"/>
 <style>
     :root {
       --navy: #1b2a4a;
@@ -381,6 +381,8 @@ tbody th { color:var(--navy); width:19%; }
 a:focus-visible { outline:3px solid #b58a24; outline-offset:4px; }
 @media(max-width:700px) { .service-cards,.sources {grid-template-columns:1fr;} th,td {padding:9px; overflow-wrap:anywhere;} table {font-size:13px;} }
 @media(prefers-reduced-motion:reduce) { html {scroll-behavior:auto;} }
+
+.sample-cta {margin: 8px 0 0 10px; background: transparent; color: white; border-color: white;} .sample-cta:hover {background:white;color:var(--navy);} .sample-grid {grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:22px;} .sample-number {display:block;color:var(--navy);font-size:28px;font-weight:bold;} .sample-detail {background:white;border:1px solid var(--line);padding:16px 20px;margin-bottom:12px;} .sample-detail summary {cursor:pointer;font-weight:bold;color:var(--navy);} .sample-detail[open] summary {margin-bottom:16px;} .sample-note {font-size:13px;color:var(--muted);margin:14px 0;} .csv-sources {margin-top:10px;} @media(max-width:700px){.sample-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.sample-cta{margin-left:0;}} @media(max-width:400px){.sample-grid{grid-template-columns:1fr;}}
 </style>
 </head>
 <body>
@@ -388,11 +390,11 @@ a:focus-visible { outline:3px solid #b58a24; outline-offset:4px; }
 <header>
 <div class="wrap">
 <a class="logo" href="#top">
-<img alt="XsellBiz" src="logo.png"/>
+<img alt="XsellBiz" onerror="this.hidden=true; this.nextElementSibling.hidden=false;" src="logo.png"/><span hidden="">XsellBiz</span>
 </a>
 <nav aria-label="Main navigation">
 <a href="#how">How it works</a><a href="#framework">Framework</a>
-<a href="#services">Services</a><a href="#responsibilities">Accountability</a>
+<a href="#services">Services</a><a href="#samples">Sample reports</a><a href="#responsibilities">Accountability</a>
 <a href="#pricing">Engagement</a>
 <a href="#faq">FAQ</a>
 <a class="btn btn-accent" href="#contact">
@@ -408,52 +410,37 @@ a:focus-visible { outline:3px solid #b58a24; outline-offset:4px; }
 <div class="eyebrow">Managed KPI reporting · Manufacturing &amp; Operations</div>
 <h1>Trusted KPIs. Consistent Reporting. Clear Accountability.</h1>
 <p class="lead">A managed reporting function for manufacturing and operations teams.</p>
-<p class="sublead">XsellBiz transforms agreed production, delivery, quality and inventory data into standardised, decision-ready Excel KPI reports — without replacing your existing systems.</p>
+<p class="sublead">XsellBiz transforms client-supplied CSV files covering production, delivery, quality and inventory into standardised, decision-ready Excel KPI reports — without direct ERP access or replacement of your existing systems.</p>
 <p class="sublead">We take responsibility for the agreed technical reporting process: canonical mapping, approved calculations, technical checks, exception reporting and scheduled delivery. Your team retains control of business definitions and decisions.</p>
 <a class="btn btn-accent" href="#contact">Discuss your reporting requirements</a>
-<div class="hero-points"><span>Standardised data</span><span>Controlled calculations</span><span>Recurring delivery</span></div></div>
+<a class="btn sample-cta" href="#samples">View sample reports</a><div class="hero-points"><span>Standardised data</span><span>Controlled calculations</span><span>Recurring delivery</span></div></div>
 </section>
 <!-- HOW IT WORKS -->
 <section id="challenges"><div class="wrap"><h2>Less reporting effort. More focus on operations.</h2><p class="section-intro">When reporting depends on manual consolidation, inconsistent calculations or individual spreadsheets, management can spend valuable time reconciling figures rather than acting on them.</p><div class="grid"><div class="card"><h3>Fragmented data</h3><p>Different source formats and reporting structures make consistent consolidation difficult.</p></div><div class="card"><h3>Recurring manual work</h3><p>Repeated preparation and calculation can consume internal capacity and introduce avoidable errors.</p></div><div class="card"><h3>Unclear accountability</h3><p>Conflicting figures and unclear definitions make it harder to establish a consistent reporting baseline.</p></div></div></div></section><section id="how">
 <div class="wrap">
 <h2>How It Works</h2>
-<p class="section-intro">
-          A structured approach to recurring operational KPI
-          reporting using your existing data sources.
-        </p>
+<p class="section-intro">A structured recurring reporting service based on agreed CSV exports supplied by your organisation.</p>
 <div class="grid">
 <div class="card">
 <div class="step-number">01</div>
 <h3>Assess</h3>
-<p>
-              We review your source reports,
-              reporting frequency, KPI definitions
-              and existing reporting requirements.
-            </p>
+<p>We review your CSV export structures, reporting frequency, KPI definitions and reporting requirements.</p>
 </div>
 <div class="card">
 <div class="step-number">02</div>
 <h3>Implement</h3>
-<p>
-              We configure, map and test the automated
-              KPI calculation and reporting process
-              against agreed specifications.
-            </p>
+<p>We configure canonical mapping, automated calculations and technical checks against agreed CSV specifications.</p>
 </div>
 <div class="card">
 <div class="step-number">03</div>
 <h3>Deliver</h3>
-<p>
-              We produce scheduled KPI reporting outputs,
-              including agreed technical validation
-              and exception reporting.
-            </p>
+<p>You supply the agreed CSV files on schedule. We process them and deliver Excel KPI results and QA exception reports.</p>
 </div>
 </div>
 </div>
 </section>
 <!-- SERVICES -->
-<section class="light-section" id="framework"><div class="wrap"><div class="eyebrow">The XsellBiz reporting framework</div><h2>One consistent structure for your KPI reporting</h2><p class="section-intro">Canonical data mapping separates agreed source formats from KPI calculation logic. This creates a repeatable technical reporting process based on approved definitions, without disclosing or requiring clients to maintain the underlying workflows.</p><div aria-label="Reporting workflow" class="workflow"><div class="sources"><div>Production &amp; delivery data</div><div>Quality &amp; inventory data</div></div><div aria-hidden="true" class="flow-arrow">↓</div><div class="flow-node primary"><strong>Canonical data model</strong><span>Agreed source mapping · Standardised structures</span></div><div aria-hidden="true" class="flow-arrow">↓</div><div class="flow-node"><strong>Automated KPI calculations</strong><span>Approved definitions · Technical checks · Exceptions</span></div><div aria-hidden="true" class="flow-arrow">↓</div><div class="flow-node"><strong>Management-ready Excel KPI reports</strong><span>Scheduled processing and delivery</span></div></div></div></section><section id="services">
+<section class="light-section" id="framework"><div class="wrap"><div class="eyebrow">The XsellBiz reporting framework</div><h2>One consistent structure for your KPI reporting</h2><p class="section-intro">Your team extracts and delivers agreed CSV files from its existing systems. Canonical mapping separates source formats from KPI calculation logic, creating a repeatable process without direct access to your ERP or disclosure of proprietary workflows.</p><div aria-label="Reporting workflow" class="workflow"><div class="flow-node"><strong>Client-supplied CSV exports</strong><span>Extracted from existing operational systems by your team</span></div><div class="sources csv-sources"><div>Production CSV</div><div>Delivery CSV</div><div>Quality CSV</div><div>Inventory CSV</div></div><div aria-hidden="true" class="flow-arrow">↓</div><div class="flow-node primary"><strong>Canonical data model</strong><span>Agreed source mapping · Standardised structures</span></div><div aria-hidden="true" class="flow-arrow">↓</div><div class="flow-node"><strong>Automated KPI calculations</strong><span>Approved definitions · Technical checks · Exceptions</span></div><div aria-hidden="true" class="flow-arrow">↓</div><div class="sources"><div><strong>Excel KPI results</strong><br/>Agreed calculated figures</div><div><strong>Excel QA exception summary</strong><br/>Identified technical exceptions</div></div></div></div></section><section id="services">
 <div class="wrap">
 <h2>Operational KPI Reporting Services</h2>
 <p class="section-intro">
@@ -462,10 +449,6 @@ a:focus-visible { outline:3px solid #b58a24; outline-offset:4px; }
           without requiring replacement of your existing systems.
         </p>
 <div class="grid service-cards"><div class="card"><h3>Production</h3><p>Agreed production performance and output KPIs.</p></div><div class="card"><h3>Delivery</h3><p>Agreed delivery and fulfilment performance KPIs.</p></div><div class="card"><h3>Quality</h3><p>Agreed quality performance indicators.</p></div><div class="card"><h3>Inventory</h3><p>Agreed inventory performance indicators.</p></div></div><h3 class="included">The managed reporting process includes</h3><ul class="service-list">
-
-
-
-
 <li>
             Automated KPI calculations
           </li>
@@ -486,7 +469,7 @@ a:focus-visible { outline:3px solid #b58a24; outline-offset:4px; }
           </li>
 </ul>
 </div>
-</section>
+</section><section class="light-section" id="samples"><div class="wrap"><div class="eyebrow">Demonstration outputs</div><h2>See what your reporting deliverables look like</h2><p class="section-intro">Selected figures from an example XsellBiz reporting run using dummy-company data. The examples illustrate Excel output content, not actual client performance.</p><div class="grid sample-grid"><div class="card"><h3>Production</h3><span class="sample-number">15,924</span><p>Actual quantity · Planned: 16,915</p></div><div class="card"><h3>Delivery</h3><span class="sample-number">87.5%</span><p>On-time delivery · 2 late deliveries</p></div><div class="card"><h3>Quality</h3><span class="sample-number">16</span><p>Number of deviations</p></div><div class="card"><h3>Inventory</h3><span class="sample-number">1,077</span><p>Available quantity · On hand: 1,143</p></div></div><details class="sample-detail"><summary>View sample KPI results</summary><div class="table-wrap"><table><caption>Selected KPI records — February 2026</caption><thead><tr><th scope="col">Area</th><th scope="col">KPI</th><th scope="col">Value</th><th scope="col">Technical status</th></tr></thead><tbody><tr><td>Production</td><td>Planned quantity</td><td>16,915</td><td>OK</td></tr><tr><td>Production</td><td>Actual quantity</td><td>15,924</td><td>OK</td></tr><tr><td>Delivery</td><td>On-time delivery</td><td>87.5%</td><td>OK</td></tr><tr><td>Delivery</td><td>Late deliveries count</td><td>2</td><td>OK</td></tr><tr><td>Quality</td><td>Number of deviations</td><td>16</td><td>OK</td></tr><tr><td>Inventory</td><td>On-hand quantity</td><td>1,143</td><td>OK</td></tr><tr><td>Inventory</td><td>Available quantity</td><td>1,077</td><td>OK</td></tr></tbody></table></div><p class="sample-note">Technical status indicates processing status, not achievement of business targets. Selected fields only; identifiers and internal metadata are omitted.</p></details><details class="sample-detail"><summary>View sample QA &amp; exception report</summary><div class="table-wrap"><table><caption>QA exception summary — example run</caption><thead><tr><th scope="col">Worksheet</th><th scope="col">Recorded exceptions</th></tr></thead><tbody><tr><td>KPI_Exceptions</td><td>0</td></tr><tr><td>Metric_Exceptions</td><td>0</td></tr></tbody></table></div><p class="sample-note">No exceptions were recorded in this example. This does not independently establish source-data accuracy or calculation correctness.</p></details><p class="sample-note">Reporting traceability includes reporting period, execution metadata, mapping version, KPI dictionary version and workflow version.</p><a class="btn btn-accent" href="#contact">Discuss your reporting requirements</a></div></section>
 <!-- RESPONSIBILITIES -->
 <section id="value"><div class="wrap"><h2>Why a managed reporting service?</h2><p class="section-intro">XsellBiz is designed to reduce repetitive reporting work and establish predictable delivery, while your organisation keeps its existing operational systems and business decision-making authority.</p><div class="grid"><div class="card"><h3>Release internal capacity</h3><p>Reduce recurring manual preparation and dependency on individual reporting specialists.</p></div><div class="card"><h3>Improve consistency</h3><p>Apply agreed calculations and technical checks across reporting periods.</p></div><div class="card"><h3>Establish continuity</h3><p>Maintain an agreed recurring reporting process with defined scope and delivery schedules.</p></div></div></div></section><section class="light-section" id="responsibilities">
 <div class="wrap">
@@ -496,7 +479,7 @@ a:focus-visible { outline:3px solid #b58a24; outline-offset:4px; }
           process. Your organisation retains control of
           its business data, definitions and decisions.
         </p>
-<div class="scope-grid"><div class="table-wrap"><table><caption>Responsibility for the agreed reporting process</caption><thead><tr><th scope="col">Area</th><th scope="col">XsellBiz</th><th scope="col">Client</th></tr></thead><tbody><tr><th scope="row">Source data</th><td>Process agreed exports and map source structures.</td><td>Provide accurate, complete and timely exports; correct source-data issues.</td></tr><tr><th scope="row">KPI definitions</th><td>Configure and apply approved calculation logic.</td><td>Approve definitions, requirements and targets.</td></tr><tr><th scope="row">Validation</th><td>Perform agreed technical checks and report identified processing exceptions.</td><td>Resolve source-data issues and confirm business validity.</td></tr><tr><th scope="row">Reporting</th><td>Prepare and deliver agreed KPI figures and reports; maintain the contracted workflow.</td><td>Interpret results and take operational decisions and actions.</td></tr></tbody></table></div><p class="scope-note">XsellBiz is accountable for the agreed technical calculation and reporting process. The client retains ownership of source data, business definitions, targets and operational decisions.</p></div>
+<div class="scope-grid"><div class="table-wrap"><table><caption>Responsibility for the agreed reporting process</caption><thead><tr><th scope="col">Area</th><th scope="col">XsellBiz</th><th scope="col">Client</th></tr></thead><tbody><tr><th scope="row">CSV extraction and timely delivery</th><td>Process agreed CSV exports</td><td>Extract and supply agreed CSV files on schedule</td></tr><tr><th scope="row">Source data accuracy</th><td>Perform agreed technical checks</td><td>Ensure accuracy, completeness and business validity; correct source-data issues</td></tr><tr><th scope="row">Canonical mapping</th><td>Configure and maintain agreed mappings</td><td>Communicate source structure changes</td></tr><tr><th scope="row">KPI definitions</th><td>Configure and apply approved calculation logic</td><td>Approve definitions, requirements and targets</td></tr><tr><th scope="row">Validation and exceptions</th><td>Perform agreed checks and report identified exceptions</td><td>Resolve source-data issues</td></tr><tr><th scope="row">Reporting and traceability</th><td>Generate and deliver agreed Excel reports; maintain contracted workflow</td><td>Review and interpret results</td></tr><tr><th scope="row">Operational decisions</th><td>Not included</td><td>Own business decisions and actions</td></tr></tbody></table></div><p class="scope-note">XsellBiz is accountable for the agreed technical calculation and reporting process. The client retains ownership of source data, business definitions, targets and operational decisions.</p></div>
 </div>
 </section>
 <!-- COMMERCIAL MODEL -->
@@ -509,11 +492,7 @@ a:focus-visible { outline:3px solid #b58a24; outline-offset:4px; }
         </p>
 <div class="pricing-box">
 <h3>Reporting Infrastructure &amp; Implementation</h3>
-<p>
-            Initial configuration, source mapping,
-            agreed KPI setup, testing and reporting
-            process implementation.
-          </p>
+<p>Initial CSV specification, canonical mapping, agreed KPI setup, testing and reporting process implementation.</p>
 <h3>Monthly Managed KPI Reporting Service</h3>
 <p>
             Scheduled KPI processing, agreed technical
@@ -549,20 +528,11 @@ a:focus-visible { outline:3px solid #b58a24; outline-offset:4px; }
 </div>
 <div class="faq-item">
 <h3>Do we need to replace our existing systems?</h3>
-<p>
-            No. XsellBiz works with agreed exports
-            from your existing operational systems,
-            such as Excel-based reports.
-          </p>
-</div>
+<p>No. Your organisation supplies agreed CSV exports from its existing systems. Direct ERP access or client-side reporting software is not required.</p>
+</div><div class="faq-item"><h3>What if our CSV structure changes?</h3><p>Changes are assessed for their impact on the agreed reporting process. Significant changes may require separately scoped mapping or configuration updates.</p></div>
 <div class="faq-item">
 <h3>What type of reports do we receive?</h3>
-<p>
-            Structured Excel KPI reports with
-            agreed calculation definitions,
-            reporting periods and applicable
-            technical exception information.
-          </p>
+<p>Structured Excel KPI results and QA exception summaries, with reporting periods, calculation status and applicable traceability information.</p>
 </div>
 <div class="faq-item">
 <h3>Who is responsible for data quality?</h3>
